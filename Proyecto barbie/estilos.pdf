@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #ffe6f2;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #ff5db1, #ff91d1);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.titulo {
+    color: white;
+    font-size: 3rem;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    background: #ffb6da;
+    padding: 10px;
+    gap: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #ff5db1;
+}
+
+.contenedor {
+    background: white;
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #ff5db1;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ff5db1;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #ff91d1;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff5db1;
+    box-shadow: 0 0 5px #ffb6da;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn {
+    background: #ff5db1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff2c8b;
+}
+
+.reset {
+    background: #ff91d1;
+}
+
+.reset:hover {
+    background: #ff5db1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 2px solid #ffb6da;
+}
+
+th {
+    background: #ff91d1;
+    color: white;
+}
